@@ -18,6 +18,5 @@ Comunnication, Puctuality, AGILE Principles, Problem Solving, Debugging, Analyth
 If you have any questions or want to collaborate feel free to shoot me a mail! <br />
 <br />
 
-/ [My mail](mailto:yuri.kuvalja@gmail.com) | [portfolio :D](https://crazoriv.github.io/index.html) \
+/ [My mail](mailto:yuri.kuvalja@gmail.com) \
 
-<!-- Yeah nice waste of time decompiling this README.MD you melt, get a life. -->
